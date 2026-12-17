@@ -1,1 +1,3 @@
-# tds-ga6-chart-1797545900
+# TDS 2026 Sep GA6 - The chart without a CSV
+
+Automated script to fetch exact date-wise revenue and submit to GitHub for verification.
